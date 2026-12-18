@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="gParede" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3070"/><stop offset="1" stop-color="#141733"/></linearGradient>
+    <linearGradient id="gCeu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4ea0"/><stop offset=".55" stop-color="#ee9f55"/><stop offset="1" stop-color="#ffdc8c"/></linearGradient>
+    <linearGradient id="gLuz" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".7"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></linearGradient>
+    <linearGradient id="gPano" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf3df"/><stop offset="1" stop-color="#e2d4b6"/></linearGradient>
+    <radialGradient id="gSol" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6cf"/><stop offset=".45" stop-color="#ffd98a" stop-opacity=".9"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gBrilho" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7a8" stop-opacity=".85"/><stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/></radialGradient>
+    <clipPath id="cArco"><path d="M700 630V230a190 190 0 0 1 380 0V630Z"/></clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="url(#gParede)"/>
+  <g fill="none" stroke="#3a4280" stroke-width="3" opacity=".5">
+    <path d="M40 90q80-36 160 0t160 8"/><path d="M420 40q60-24 120 0"/><path d="M30 330q90-30 180 0"/>
+  </g>
+  <g clip-path="url(#cArco)">
+    <rect x="700" y="40" width="380" height="590" fill="url(#gCeu)"/>
+    <circle cx="890" cy="470" r="150" fill="url(#gSol)"/>
+    <path d="M700 500q80-50 170-20t210-22V630H700Z" fill="#26325a"/>
+    <path d="M700 560q100-36 190-8t190-6V630H700Z" fill="#161d3c"/>
+  </g>
+  <path d="M700 630V230a190 190 0 0 1 380 0V630" fill="none" stroke="#0f1230" stroke-width="22"/>
+  <circle cx="1170" cy="560" r="130" fill="#4f5372" stroke="#2d3150" stroke-width="4"/>
+  <polygon points="696,260 696,560 430,630 120,630" fill="url(#gLuz)"/>
+  <!-- bancada -->
+  <ellipse cx="400" cy="640" rx="400" ry="22" fill="#0d0f20" opacity=".6"/>
+  <path d="M30 596 L90 520 H740 L800 596 Z" fill="#5b6188"/>
+  <rect x="30" y="596" width="770" height="60" fill="#3a3f60"/>
+  <!-- lençóis -->
+  <path d="M330 540C360 480 440 466 520 486 590 462 680 466 740 496c26 12 44 26 50 44Z" fill="url(#gPano)" stroke="#c9bb9a" stroke-width="3"/>
+  <path d="M400 514q50-14 96-4M540 500q60-12 112 2M470 536q66-12 150-4" fill="none" stroke="#c9bb9a" stroke-width="3" opacity=".85"/>
+  <!-- lenço à parte, grande e com brilho -->
+  <circle cx="190" cy="500" r="150" fill="url(#gBrilho)"/>
+  <ellipse cx="190" cy="520" rx="132" ry="46" fill="none" stroke="#ffe7a8" stroke-width="4" stroke-dasharray="9 11"/>
+  <g transform="translate(88 480) scale(2.4)">
+    <rect x="0" y="0" width="84" height="30" rx="13" fill="#f4ead3" stroke="#c9bb9a" stroke-width="2"/>
+    <path d="M26 2q-6 13 0 26M52 2q-6 13 0 26" fill="none" stroke="#c9bb9a" stroke-width="2"/>
+    <ellipse cx="78" cy="15" rx="7" ry="13" fill="#e8dcc0" stroke="#c9bb9a" stroke-width="2"/>
+  </g>
+  <!-- título -->
+  <text x="70" y="190" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="104" fill="#fbf6ea">O lenço</text>
+  <text x="70" y="298" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="104" fill="#f2c36b">dobrado</text>
+  <text x="74" y="352" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#f1e6cc">Tudo com ordem e decência</text>
+</svg>
