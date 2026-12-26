@@ -3,6 +3,9 @@
 Estudo sobre João 20:5-8 (o lenço que estava "num lugar à parte") e 1 Coríntios 14:40 ("tudo decentemente e com ordem"), com textos correlatos e Ellen White (*O Desejado de Todas as Nações*, p. 558; *Conselhos sobre Saúde*, p. 101).
 Criado em 18/12/2026 a pedido do dono. Repo `PauloRLTenorio/lenco-dobrado` (`main`, Pages): https://paulorltenorio.github.io/lenco-dobrado/ — **com `noindex`** até o "coloca em produção". Cartão no hub `estudos-biblicos` (grupo "Estudos bíblicos", capa `capas/lenco-dobrado.jpg`).
 
+## Verso central
+**João 20:7** (decisão do dono, 26/12/2026): o lenço dobrado é o ponto de partida e fica em destaque (abertura e seção `#verso`). 1 Coríntios 14:40 é o verso de apoio.
+
 ## Como é
 - Página única (`index.html`), HTML + CSS + 1 JS (`js/cena.js`), sem build e sem internet (fora os links para a Bíblia e o EGW). CSP sem script/estilo inline: estilos só em `css/estudo.css`.
 - Cena interativa em SVG (sepulcro, lençóis, lenço, lugar vazio): 3 pontos; cada um abre um painel com o versículo. Sem JavaScript, os 3 painéis aparecem abertos. Celular em pé: o JS aproxima o enquadramento (`viewBox`).

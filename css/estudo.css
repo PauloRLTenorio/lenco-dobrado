@@ -23,6 +23,22 @@ h1{margin:0 0 .25em;font-size:clamp(2.3rem,8vw,3.6rem);line-height:1.08;font-wei
 .atalhos a{padding:6px 12px;border-radius:99px;background:rgba(255,255,255,.12);color:#fbf6ea;text-decoration:none;font-size:.88rem;font-weight:600}
 .atalhos a:hover{background:rgba(255,255,255,.22)}
 
+.chave.principal{background:rgba(255,255,255,.14);border-left-width:6px;margin-bottom:12px}
+.chave.principal p{font-size:clamp(1.4rem,5vw,1.75rem);font-style:normal}
+.chave mark{background:var(--ouro);color:#14183a;border-radius:4px;padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.chave.apoio p{font-size:1.05rem}
+
+/* verso central */
+.central{background:var(--card);border:2px solid var(--ouro);border-radius:18px;padding:20px 18px;margin:0 0 16px;box-shadow:var(--sombra)}
+.central blockquote.texto{font-size:clamp(1.35rem,4.6vw,1.7rem);line-height:1.7;margin:0 0 6px}
+.central .texto span[class^=m]{border-bottom:5px solid;padding-bottom:1px}
+.central .m1{--c:var(--azul)}.central .m2{--c:var(--verde)}.central .m3{--c:var(--laranja)}.central .m4{--c:var(--roxo)}
+.central .texto span[class^=m]{border-color:var(--c)}
+.partes{display:grid;gap:10px;margin:18px 0 0}
+.partes div{border-left:5px solid var(--c);padding:2px 0 2px 12px}
+.partes dt{font-weight:700;color:var(--c)}
+.partes dd{margin:0}
+
 /* blocos */
 .bloco{max-width:760px;margin:0 auto;padding:40px 16px 8px}
 .bloco.largo{max-width:900px}
