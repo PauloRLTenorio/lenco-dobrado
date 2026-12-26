@@ -11,6 +11,6 @@ Criado em 18/12/2026 a pedido do dono. Repo `PauloRLTenorio/lenco-dobrado` (`mai
 
 ## Regras do conteúdo
 - Bíblia: ARC, conferida no bibliaonline. Ellen White: citações literais com link para o parágrafo (`m.egwwritings.org/pt/book/<ID>`; DTN 558.1 = 1813.3505, 558.2 = 1813.3506, CSa 101.1 = 11094.527).
-- O que é leitura do estudo fica marcado **Reflexão**. A história popular do "guardanapo do patrão" (volto) está num cartão cinza como **lenda sem base**: o estudo não se apoia nela.
+- O que é leitura do estudo fica marcado **Reflexão**. A história popular do "guardanapo do patrão" (volto) **ficou de fora** a pedido do dono (26/12/2026): não recolocar.
 - A ARC diz "enrolado"; Ellen White diz "dobradas". O estudo mostra os dois.
 - Não versionar o texto de livros além dos trechos citados.
